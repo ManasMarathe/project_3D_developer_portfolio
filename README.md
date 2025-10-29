@@ -88,36 +88,36 @@ Make sure you have the following installed on your machine:
 
 **Cloning the Repository**
 
-```bash
+\`\`\`bash
 git clone git@github.com:adrianhajdin/project_3D_developer_portfolio.git
 cd project_3D_developer_portfolio
-```
+\`\`\`
 
 **Installation**
 
 Install the project dependencies using npm:
 
-```bash
+\`\`\`bash
 npm install
-```
+\`\`\`
 
 **Set Up Environment Variables**
 
 Create a new file named `.env` in the root of your project and add the following content:
 
-```env
+\`\`\`env
 REACT_APP_EMAILJS_USERID=your_emailjs_user_id
 REACT_APP_EMAILJS_TEMPLATEID=your_emailjs_template_id
 REACT_APP_EMAILJS_RECEIVERID=your_emailjs_receiver_id
-```
+\`\`\`
 
 Replace the placeholder values with your actual EmailJS credentials. You can obtain these credentials by signing up on the [EmailJS website](https://www.emailjs.com/).
 
 **Running the Project**
 
-```bash
+\`\`\`bash
 npm run dev
-```
+\`\`\`
 
 Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
 
@@ -126,7 +126,7 @@ Open [http://localhost:5173](http://localhost:5173) in your browser to view the 
 <details>
 <summary><code>constants.js</code></summary>
 
-```javascript
+\`\`\`javascript
 import {
   mobile,
   backend,
@@ -392,13 +392,13 @@ const projects = [
 ];
 
 export { services, technologies, experiences, testimonials, projects };
-```
+\`\`\`
 </details>
 
 <details>
 <summary><code>index.css</code></summary>
 
-```css
+\`\`\`css
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
 @tailwind base;
@@ -603,13 +603,13 @@ export { services, technologies, experiences, testimonials, projects };
       -2.6em 0em 0 0em rgba(255, 255, 255, 0.7), -1.8em -1.8em 0 0em #ffffff;
   }
 }
-```
+\`\`\`
 </details>
 
 <details>
 <summary><code>Motion.js</code></summary>
 
-```javascript
+\`\`\`javascript
 export const textVariant = (delay) => {
   return {
     hidden: {
@@ -698,13 +698,13 @@ export const staggerContainer = (staggerChildren, delayChildren) => {
     },
   };
 };
-```
+\`\`\`
 </details>
 
 <details>
 <summary><code>styles.js</code></summary>
 
-```javascript
+\`\`\`javascript
 const styles = {
   paddingX: "sm:px-16 px-6",
   paddingY: "sm:py-16 py-6",
@@ -722,14 +722,14 @@ const styles = {
 };
 
 export { styles };
-```
+\`\`\`
 
 </details>
 
 <details>
 <summary><code>tailwind.config.cjs</code></summary>
 
-```javascript
+\`\`\`javascript
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ["./src/**/*.{js,jsx}"],
@@ -757,7 +757,7 @@ module.exports = {
   },
   plugins: [],
 };
-```
+\`\`\`
 
 </details>
 
