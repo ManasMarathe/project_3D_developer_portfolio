@@ -41,7 +41,7 @@ const Contact = () => {
           from_name: form.name,
           to_name: "Manas Marathe",
           from_email: form.email,
-          to_email: "manas@example.com",
+          to_email: "manasvmarathe@gmail.com",
           message: form.message,
         },
         import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY,
